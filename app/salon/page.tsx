@@ -111,7 +111,7 @@ export default function SalonPage() {
         {/* Background Image */}
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: "url('/images/salon.png')" }}
+          style={{ backgroundImage: "url('/images/salon.webp')" }}
         />
 
         {/* LIGHTER OVERLAYS to make the image more visible */}
@@ -201,12 +201,12 @@ export default function SalonPage() {
         {/* Mobile image */}
         <source
           media="(max-width: 767px)"
-          srcSet="/images/beauty_mobile.png"
+          srcSet="/images/beauty_mobile.webp"
         />
 
         {/* Desktop image */}
         <img
-          src="/images/beauty.png"
+          src="/images/beauty.webp"
           alt="Hair washing at GLAM salon"
           className="h-full w-full object-cover object-left"
         />
@@ -326,7 +326,7 @@ export default function SalonPage() {
 {/* Mobile background */}
 <picture className="absolute inset-0 z-0 block lg:hidden">
   <img
-    src="/images/designed_mobile.png"
+    src="/images/designed_mobile.webp"
     alt=""
     className="h-full w-full object-cover object-center"
   />
@@ -336,7 +336,7 @@ export default function SalonPage() {
 <div
   className="absolute inset-0 z-0 hidden bg-cover bg-right bg-no-repeat lg:block"
   style={{
-    backgroundImage: "url('/images/designed.png')",
+    backgroundImage: "url('/images/designed.webp')",
   }}
 />
 
@@ -604,7 +604,7 @@ export default function SalonPage() {
   {/* Background image — desktop only */}
   <div
     className="absolute inset-0 hidden scale-105 bg-cover bg-center bg-no-repeat blur-[3px] lg:block"
-    style={{ backgroundImage: "url('/images/mirror.png')" }}
+    style={{ backgroundImage: "url('/images/mirror.webp')" }}
   />
   <div className="absolute inset-0 hidden bg-black/25 lg:block" />
   <div className="absolute inset-0 hidden bg-gradient-to-r from-[#090909]/95 via-[#090909]/50 to-transparent lg:block" />
@@ -734,7 +734,7 @@ export default function SalonPage() {
 
         <div className="mt-16 w-full overflow-hidden rounded-lg">
           <img
-            src="/images/cta.png"
+            src="/images/cta.webp"
             alt="GLAM Salon Experience"
             className="block h-auto w-full"
           />

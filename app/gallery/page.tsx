@@ -40,8 +40,8 @@ const testimonials = [
   {
     image: "/images/testimonial-3.jpg",
     service: "BEAUTY · FACIAL",
-    quote: "I still looked like myself, only elevated.",
-    description: "The perfect 'first time' for me — flattering, customized and beautifully done.",
+    quote: "I came in for a refresh and left feeling brand new.",
+    description: "Loved how comfortable and relaxed the entire experience was.",
     treatments: "Signature Facial, LED Therapy, Head Massage",
     name: "Rohina",
   },
@@ -95,7 +95,7 @@ export default function GalleryPage() {
       <section className="relative flex min-h-[80vh] flex-col justify-center px-6 py-12 sm:px-10 lg:min-h-[90vh] lg:px-16">
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: "url('/images/galllery.png')" }}
+          style={{ backgroundImage: "url('/images/galllery.webp')" }}
         />
         
         {/* Reduced the solid black overlay from 40% to 15% */}
@@ -189,7 +189,7 @@ export default function GalleryPage() {
   {/* Desktop background */}
   <div
     className="absolute inset-0 hidden scale-110 bg-cover bg-center blur-[6px] lg:block"
-    style={{ backgroundImage: "url('/images/galllery.png')" }}
+    style={{ backgroundImage: "url('/images/galllery.webp')" }}
   />
   <div className="absolute inset-0 hidden bg-black/80 lg:block" />
 

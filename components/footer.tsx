@@ -14,7 +14,7 @@ export default function Footer() {
           <div className="flex flex-col items-center md:items-start">
             <a href="#home" aria-label="The Glam Salon home">
               <img
-                src="/images/logo.png"
+                src="/images/logo.webp"
                 alt="The Glam Salon"
                 className="h-16 w-auto object-contain"
               />

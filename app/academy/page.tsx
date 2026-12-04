@@ -23,7 +23,7 @@ export default function AcademyPage() {
           {/* Logo (Placeholder - replace src with the Bharti Taneja red logo) */}
           <Link href="/" className="shrink-0 flex items-center justify-center">
             <img
-              src="/images/alpslogo.png" 
+              src="/images/alpslogo.webp" 
               alt="Bharti Taneja"
               className="h-8 w-auto object-contain sm:h-10"
             />
@@ -44,7 +44,7 @@ export default function AcademyPage() {
               className="ml-0 shrink-0 sm:ml-20 lg:ml-24"
             >
               <img
-                src="/images/logo.png"
+                src="/images/logo.webp"
                 alt="The Glam Salon"
                 className="h-10 w-auto object-contain sm:h-14"
               />
@@ -58,7 +58,7 @@ export default function AcademyPage() {
         {/* Background Image */}
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: "url('/images/academybg2.png')" }}
+          style={{ backgroundImage: "url('/images/academybg2.webp')" }}
         />
 
         {/* Additional Bottom Gradient */}
@@ -160,7 +160,7 @@ export default function AcademyPage() {
         <div
           className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
           style={{
-            backgroundImage: "url('/images/academybg1.png')",
+            backgroundImage: "url('/images/academybg1.webp')",
           }}
         />
 
@@ -242,7 +242,7 @@ export default function AcademyPage() {
           <div className="flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:grid sm:grid-cols-3 sm:gap-6 sm:overflow-visible sm:pb-0 lg:col-span-8">
             {[
               {
-                img: "/images/founderdir.png",
+                img: "/images/founderdir.webp",
                 alt: "Dr. Bharti Taneja",
                 name: "Dr. Bharti Taneja",
                 role: "Founder - Blossom",
@@ -250,7 +250,7 @@ export default function AcademyPage() {
                 highlight: false,
               },
               {
-                img: "/images/executivedir.png",
+                img: "/images/executivedir.webp",
                 alt: "Gunjan Taneja Gaur",
                 name: "Gunjan Taneja Gaur",
                 role: "Executive Director",
@@ -258,7 +258,7 @@ export default function AcademyPage() {
                 highlight: true,
               },
               {
-                img: "/images/director.png",
+                img: "/images/director.webp",
                 alt: "Ishika Taneja",
                 name: "Ishika Taneja",
                 role: "MD, Blossom/US Beauty Group",
@@ -310,7 +310,7 @@ export default function AcademyPage() {
         {/* Background image */}
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: "url('/images/academybg3.png')" }}
+          style={{ backgroundImage: "url('/images/academybg3.webp')" }}
         />
         {/* Light overlay so the text stays readable */}
         <div className="absolute inset-0 bg-black/30" />
@@ -365,14 +365,14 @@ export default function AcademyPage() {
                 no: "01",
                 title: "Professional Makeup",
                 desc: "From foundational techniques to airbrush application and occasion makeup.",
-                img: "/images/makeup.png",
+                img: "/images/makeup.webp",
                 icon: ["M8 22h8", "M9 22v-6h6v6", "M10 16v-5h4v5", "M10 11l4-8 1 1-3 7"],
               },
               {
                 no: "02",
                 title: "Hair Design & Styling",
                 desc: "Cut, colour, texture, styling, and the techniques behind each finished look.",
-                img: "/images/hair.png",
+                img: "/images/hair.webp",
                 icon: [
                   "M9.06 11.9l8.07-8.06a2.85 2.85 0 114.03 4.03l-8.06 8.08",
                   "M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 00-3-3.02z",
@@ -382,7 +382,7 @@ export default function AcademyPage() {
                 no: "03",
                 title: "Skin Culture & Salon Management",
                 desc: "Cut, colour, texture, styling, and the techniques behind each finished look.",
-                img: "/images/skin.png",
+                img: "/images/skin.webp",
                 icon: [
                   "M12 3c2 3 2 6 0 9-2-3-2-6 0-9z",
                   "M12 12c-1-3-4-4-7-3 0 3 3 6 7 6",
@@ -394,7 +394,7 @@ export default function AcademyPage() {
                 no: "04",
                 title: "Nail Art & Extensions",
                 desc: "Precision, structure, and creative expression through contemporary nail techniques.",
-                img: "/images/nail.png",
+                img: "/images/nail.webp",
                 icon: ["M9 3h6v4H9z", "M7 7h10v13a1 1 0 01-1 1H8a1 1 0 01-1-1z", "M12 12v4"],
               },
             ].map((item) => (
@@ -464,7 +464,7 @@ export default function AcademyPage() {
         {/* Background image */}
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{ backgroundImage: "url('/images/academybg4.png')" }}
+          style={{ backgroundImage: "url('/images/academybg4.webp')" }}
         />
         <div className="absolute inset-0 bg-black/30" />
 
@@ -519,7 +519,7 @@ export default function AcademyPage() {
                 desc: "Develop skills across beauty, hair, makeup, and salon management.",
                 includes: ["skin anatomy", "12 saree draping styles", "and 40 hairstyles"],
                 cta: "REQUEST COURSE EMAIL",
-                img: "/images/diploma-1.png",
+                img: "/images/diploma-1.webp",
               },
               {
                 code: "(D3HM)",
@@ -529,7 +529,7 @@ export default function AcademyPage() {
                 desc: "Explore core beauty techniques.",
                 includes: ["15 types of haircuts", "38 hairstyles", "chemical hair treatments through a structured program"],
                 cta: "EXPLORE BASIC OPTIONS",
-                img: "/images/diploma-2.png",
+                img: "/images/diploma-2.webp",
               },
             ].map((course) => (
               <div key={course.code} className="flex flex-col gap-5 sm:flex-row sm:gap-8">
@@ -592,7 +592,7 @@ export default function AcademyPage() {
   {/* Background image */}
   <div
     className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-    style={{ backgroundImage: "url('/images/academybg4.png')" }}
+    style={{ backgroundImage: "url('/images/academybg4.webp')" }}
   />
   <div className="absolute inset-0 bg-black/30" />
 
@@ -629,28 +629,28 @@ export default function AcademyPage() {
           meta: "6 Days · Makeup",
           desc: "Explore airbrush application techniques for a smooth, even finish.",
           includes: ["Professional brush kit"],
-          img: "/images/airbrush.png",
+          img: "/images/airbrush.webp",
         },
         {
           title: "Diploma in Beauty Culture",
           meta: "3 Months · Skin & Beauty",
           desc: "Learn skin physiology, essential beauty treatments, facials, manicures, pedicures, and permanent hair reduction techniques.",
           includes: ["Basic product kit"],
-          img: "/images/skin&beauty.png",
+          img: "/images/skin&beauty.webp",
         },
     {
           title: "Certificate Course in Saree Draping",
           meta: "15 Days · Draping & Styling",
           desc: "Study 15 draping styles across sarees, lehengas, and dupattas.",
           includes: [],
-          img: "/images/saree.png",
+          img: "/images/saree.webp",
         },
         {
           title: "Certificate in Permanent Makeup",
           meta: "10 Days · Permanent Makeup",
           desc: "Explore eyebrow, kajal, and eyeliner techniques, alongside specialised camouflage techniques.",
           includes: [],
-          img: "/images/permanent.png",
+          img: "/images/permanent.webp",
         },
       ].map((course) => (
         <div
@@ -729,7 +729,7 @@ id="enquire"
   {/* Background image */}
   <div
     className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-    style={{ backgroundImage: "url('/images/academybg5.png')" }}
+    style={{ backgroundImage: "url('/images/academybg5.webp')" }}
   />
   <div className="absolute inset-0 bg-black/30" />
 
@@ -864,7 +864,7 @@ id="enquire"
   {/* Background image */}
   <div
     className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-    style={{ backgroundImage: "url('/images/academybg6.png')" }}
+    style={{ backgroundImage: "url('/images/academybg6.webp')" }}
   />
   <div className="absolute inset-0 bg-black/30" />
 

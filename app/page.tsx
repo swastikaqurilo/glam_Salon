@@ -12,37 +12,37 @@ const services = [
   {
     title: "BEAUTY & GROOMING",
     description: "Thoughtful beauty services tailored to you.",
-    image: "/images/beautyngrom.png",
+    image: "/images/beautyngrom.webp",
     number: "01",
   },
   {
     title: "SKIN",
     description: "Personalised care for healthy, radiant skin.",
-    image: "/images/careskin.png",
+    image: "/images/careskin.webp",
     number: "02",
   },
   {
     title: "HAIR",
     description: "Cuts, colour and styling made for you.",
-    image: "/images/hairrr.png",
+    image: "/images/hairrr.webp",
     number: "03",
   },
   {
     title: "NAILS",
     description: "Beautiful details, finished to perfection.",
-    image: "/images/nailss.png",
+    image: "/images/nailss.webp",
     number: "04",
   },
   {
     title: "BODY & WELLNESS",
     description: "Take a moment to relax and recharge.",
-    image: "/images/bodynwell.png",
+    image: "/images/bodynwell.webp",
     number: "05",
   },
   {
     title: "FOR HIM",
     description: "Modern grooming with a personal touch.",
-    image: "/images/forhim.png",
+    image: "/images/forhim.webp",
     number: "06",
   },
 ];
@@ -176,36 +176,36 @@ const serviceRecommendations: Record<
   ],
 };
 
-const signatureExperiences = [
-  {
-    title: "THE COLOUR EDIT",
-    subtitle: "Colour, considered.",
-    description: "From precision balayage to bespoke colour, tailored to your features, style and individuality.",
-    link: "EXPLORE EXPERIENCE",
-    image: "/images/colour-edit.jpg", // replace with your image
-  },
-  {
-    title: "THE GLOW RITUAL",
-    subtitle: "Skin in its best light.",
-    description: "Advanced facials, gentle resurfacing, and serene rituals to restore your natural radiance.",
-    link: "DISCOVER SKIN",
-    image: "/images/glow-ritual.jpg", // replace with your image
-  },
-  {
-    title: "THE RESET",
-    subtitle: "Time for calm to yourself.",
-    description: "From a quick trim to a deeply restorative massage — total reset, restore and reset.",
-    link: "DISCOVER WELLNESS",
-    image: "/images/the-reset.jpg", // replace with your image
-  },
-  {
-    title: "THE GENTLEMEN'S EDIT",
-    subtitle: "Grooming, with intention.",
-    description: "Precision cuts, refined grooming and nourishing care designed for the modern gentleman.",
-    link: "DISCOVER MEN'S",
-    image: "/images/gents-edit.jpg", // replace with your image
-  },
-];
+// const signatureExperiences = [
+//   {
+//     title: "THE COLOUR EDIT",
+//     subtitle: "Colour, considered.",
+//     description: "From precision balayage to bespoke colour, tailored to your features, style and individuality.",
+//     link: "EXPLORE EXPERIENCE",
+//     image: "/images/colour-edit.jpg", // replace with your image
+//   },
+//   {
+//     title: "THE GLOW RITUAL",
+//     subtitle: "Skin in its best light.",
+//     description: "Advanced facials, gentle resurfacing, and serene rituals to restore your natural radiance.",
+//     link: "DISCOVER SKIN",
+//     image: "/images/glow-ritual.jpg", // replace with your image
+//   },
+//   {
+//     title: "THE RESET",
+//     subtitle: "Time for calm to yourself.",
+//     description: "From a quick trim to a deeply restorative massage — total reset, restore and reset.",
+//     link: "DISCOVER WELLNESS",
+//     image: "/images/the-reset.jpg", // replace with your image
+//   },
+//   {
+//     title: "THE GENTLEMEN'S EDIT",
+//     subtitle: "Grooming, with intention.",
+//     description: "Precision cuts, refined grooming and nourishing care designed for the modern gentleman.",
+//     link: "DISCOVER MEN'S",
+//     image: "/images/gents-edit.jpg", // replace with your image
+//   },
+// ];
 
 const newTestimonials = [
   {
@@ -257,7 +257,7 @@ export default function Home() {
   {/* Background image */}
   <div
     className="absolute inset-0 bg-cover bg-[position:75%_center] lg:bg-center"
-    style={{ backgroundImage: "url('/images/hero.png')" }}
+    style={{ backgroundImage: "url('/images/hero.webp')" }}
   />
 
   {/* Overlays */}
@@ -407,7 +407,7 @@ export default function Home() {
           {/* Image */}
           <div className="order-3 mb-7 w-full overflow-hidden rounded-[28px] md:order-none md:col-start-1 md:row-start-1 md:row-span-3 md:mb-0 md:rounded-[28px]">
             <img
-              src="/images/about.png"
+              src="/images/about.webp"
               alt="The Glam Salon interior"
               className="block aspect-[16/9] h-auto w-full object-cover object-center md:aspect-auto"
             />
@@ -488,7 +488,7 @@ export default function Home() {
       </section>
 
       {/* SIGNATURE EXPERIENCES */}
-      <section className="bg-black px-6 py-20 text-[#F6F2EC] sm:px-10 lg:px-16 lg:py-28">
+      {/* <section className="bg-black px-6 py-20 text-[#F6F2EC] sm:px-10 lg:px-16 lg:py-28">
         <div className="mx-auto max-w-7xl">
           <div className="mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <h2 className="font-accent text-4xl font-normal uppercase leading-[1.1] tracking-[0.02em] sm:text-5xl">
@@ -527,7 +527,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* QUIZ CTA */}
       <section className="bg-black px-6 py-16 text-[#F6F2EC] sm:px-10 lg:px-16 lg:py-20">
@@ -537,7 +537,7 @@ export default function Home() {
             {/* Image */}
             <div className="relative min-h-[300px] lg:min-h-full">
               <img
-                src="/images/consultation.jpg" 
+                src="/images/consultation.webp" 
                 alt="Salon consultation"
                 className="absolute inset-0 h-full w-full object-cover"
               />
@@ -716,7 +716,7 @@ export default function Home() {
 
           <div className="relative left-1/2 mt-16 w-screen -translate-x-1/2 overflow-hidden">
             <img
-              src="/images/cta.png"
+              src="/images/cta.webp"
               alt="GLAM Salon Experience"
               className="block h-auto w-full"
             />

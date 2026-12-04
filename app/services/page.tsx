@@ -10,32 +10,32 @@ const serviceCategories = [
   {
     title: "HAIR",
     items: "CUT · COLOUR · STYLE · TREAT",
-    image: "/images/hairrr.png",
+    image: "/images/hairrr.webp",
   },
   {
     title: "SKIN",
     items: "CLASSIC · TREAT · GLOW · SIGN",
-    image: "/images/careskin.png",
+    image: "/images/careskin.webp",
   },
   {
     title: "BEAUTY & GROOMING",
     items: "WAXING · THREADING · MAKEUP",
-    image: "/images/beautyngrom.png",
+    image: "/images/beautyngrom.webp",
   },
   {
     title: "NAILS",
     items: "MANICURE · PEDICURE · ART",
-    image: "/images/nailss.png",
+    image: "/images/nailss.webp",
   },
   {
     title: "BODY & WELLNESS",
     items: "RELAX · RESTORE · REJUVENATE",
-    image: "/images/bodynwell.png",
+    image: "/images/bodynwell.webp",
   },
   {
     title: "FOR HIM",
     items: "HAIR · GROOMING · SKIN · WELLNESS",
-    image: "/images/forhim.png",
+    image: "/images/forhim.webp",
   },
 ];
 
@@ -145,7 +145,7 @@ export default function ServicesPage() {
   <div
     className="absolute inset-0 bg-cover bg-center"
     style={{
-      backgroundImage: "url('/images/services.png')",
+      backgroundImage: "url('/images/services.webp')",
       filter: "brightness(1.1)",
     }}
   />
@@ -343,7 +343,7 @@ export default function ServicesPage() {
           {/* DESKTOP CATEGORY STRIP - unchanged */}
           <div className="relative hidden sm:block w-full overflow-hidden rounded-md">
             <img
-              src="/images/cta.png"
+              src="/images/cta.webp"
               alt="GLAM salon service categories"
               className="block h-auto w-full"
             />

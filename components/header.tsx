@@ -34,7 +34,7 @@ export default function Header({
           className="ml-0 shrink-0 sm:ml-20 lg:ml-24"
         >
           <img
-            src="/images/logo.png"
+            src="/images/logo.webp"
             alt="The Glam Salon"
             className="h-10 w-auto object-contain sm:h-14"
           />
@@ -127,7 +127,7 @@ export default function Header({
         {/* Sidebar Header */}
         <div className="mb-14 flex items-center justify-between">
           <img
-            src="/images/logo.png"
+            src="/images/logo.webp"
             alt="The Glam Salon"
             className="h-11 w-auto object-contain"
           />
