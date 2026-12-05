@@ -119,13 +119,21 @@ export default function AcademyPage() {
 
           {/* Buttons */}
           <div className="mt-7 flex w-full flex-col items-stretch justify-center gap-3 sm:mt-10 sm:w-auto sm:flex-row sm:items-center sm:gap-4">
-           <a
-              href="#categories"
-              className="mx-auto inline-flex w-full max-w-[300px] items-center justify-center gap-2 bg-[#F2E6CB] px-6 py-4 text-[12px] font-bold tracking-[0.12em] !text-black transition-colors hover:bg-[#C5A059] sm:mx-0 sm:w-auto sm:max-w-none sm:px-7 sm:py-3.5 sm:text-[11px] sm:tracking-[0.14em]"
-            >
+           <a href="/services">
               EXPLORE SERVICES
-              <svg width="8" height="8" viewBox="0 0 8 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M5.875 5.375V2.125H2.625M5.875 2.125L2.125 5.875" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+              <svg
+                width="8"
+                height="8"
+                viewBox="0 0 8 8"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M5.875 5.375V2.125H2.625M5.875 2.125L2.125 5.875"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  stroke="black"
+                />
               </svg>
             </a>
 
@@ -519,7 +527,7 @@ export default function AcademyPage() {
                 desc: "Develop skills across beauty, hair, makeup, and salon management.",
                 includes: ["skin anatomy", "12 saree draping styles", "and 40 hairstyles"],
                 cta: "REQUEST COURSE EMAIL",
-                img: "/images/diploma-1.webp",
+                img: "/images/PG_Diploma.webp",
               },
               {
                 code: "(D3HM)",
@@ -529,7 +537,7 @@ export default function AcademyPage() {
                 desc: "Explore core beauty techniques.",
                 includes: ["15 types of haircuts", "38 hairstyles", "chemical hair treatments through a structured program"],
                 cta: "EXPLORE BASIC OPTIONS",
-                img: "/images/diploma-2.webp",
+                img: "/images/Diplomainbeauty.webp",
               },
             ].map((course) => (
               <div key={course.code} className="flex flex-col gap-5 sm:flex-row sm:gap-8">
@@ -858,7 +866,6 @@ id="enquire"
   </div>
 </section>
 
-{/* FAQ SECTION */}
 {/* FAQ SECTION */}
 <section className="relative overflow-hidden bg-[#090909] px-6 py-20 sm:px-10 lg:px-16 lg:py-24">
   {/* Background image */}
