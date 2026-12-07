@@ -23,7 +23,7 @@ const cormorant = Cormorant_Garamond({
 
 const testimonials = [
   {
-    image: "/images/testimonial-1.jpg",
+    image: "/images/review1.webp",
     service: "BEAUTY · FACIAL",
     quote: "I still looked like myself, only elevated.",
     description: "The perfect 'first time' for me — flattering, customized and beautifully done.",
@@ -31,14 +31,14 @@ const testimonials = [
     name: "Nirva",
   },
   {
-    image: "/images/testimonial-2.jpg",
+    image: "/images/review2.webp",
     service: "NAIL · BEAUTY",
     quote: "The details make all the difference.",
     description: "The shape, finish and attention to detail were lovely, and it still felt simple, relaxed and beautifully done.",
     name: "Ruchi",
   },
   {
-    image: "/images/testimonial-3.jpg",
+    image: "/images/review3.png",
     service: "BEAUTY · FACIAL",
     quote: "I came in for a refresh and left feeling brand new.",
     description: "Loved how comfortable and relaxed the entire experience was.",
@@ -46,7 +46,7 @@ const testimonials = [
     name: "Rohina",
   },
   {
-    image: "/images/testimonial-4.jpg",
+    image: "/images/review4.webp",
     service: "FOR HIM · HAIR & GROOMING",
     quote: "Good service without the fuss.",
     description: "The stylist listened, offered helpful suggestions and I left looking sharp — quick, easy appointment and a great finish.",
@@ -55,18 +55,18 @@ const testimonials = [
 ];
 
 const galleryItems = [
-  { src: "/images/gallery-1.jpg", category: "Hair" },
-  { src: "/images/gallery-2.jpg", category: "Skin" },
-  { src: "/images/gallery-3.jpg", category: "Nails" },
-  { src: "/images/gallery-4.jpg", category: "Beauty & Grooming" },
-  { src: "/images/gallery-5.jpg", category: "For Him" },
-  { src: "/images/gallery-6.jpg", category: "Body & Wellness" },
-  { src: "/images/gallery-7.jpg", category: "Hair" },
-  { src: "/images/gallery-8.jpg", category: "Skin" },
+  { src: "/images/hairrr.webp", category: "Hair" },
+  { src: "/images/skin.webp", category: "Skin" },
+  { src: "/images/nailss.webp", category: "Nails" },
+  { src: "/images/beautyngrom.webp", category: "Beauty & Grooming" },
+  { src: "/images/forhim.webp", category: "For Him" },
+  { src: "/images/bodynwell.webp", category: "Body & Wellness" },
+  { src: "/images/hair.webp", category: "Hair" },
+  { src: "/images/careskin.webp", category: "Skin" },
 ];
 
-const SLIDE_GROW = [5, 2.7, 2.2, 1.6];
-const SLIDE_BRIGHTNESS = [1, 0.7, 0.5, 0.35];
+const SLIDE_GROW = [5, 2.5, 1.2];
+const SLIDE_BRIGHTNESS = [1, 0.65, 0.4];
 
 export default function GalleryPage() {
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -79,7 +79,7 @@ export default function GalleryPage() {
       ? galleryItems
       : galleryItems.filter((item) => item.category === activeFilter);
   const n = filtered.length;
-  const half = Math.min(3, Math.floor((n - 1) / 2));
+  const half = Math.min(2, Math.floor((n - 1) / 2));
   const offsets = n === 0 ? [] : Array.from({ length: half * 2 + 1 }, (_, i) => i - half);
   const go = (d: number) => n > 0 && setCurrent((c) => (c + d + n) % n);
 
@@ -323,7 +323,7 @@ export default function GalleryPage() {
         const dist = Math.abs(offset);
         return (
           <button
-            key={item.src}
+            key={`${item.src}-${offset}`}
             type="button"
             onClick={() => go(offset)}
             aria-label={`Show image ${offset === 0 ? "(current)" : ""}`}
